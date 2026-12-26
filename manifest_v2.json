@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "cc.kealnb.melon",
+    "restype": "quick_app",
+    "name": "合成大西瓜",
+    "description": "专为手环手表打造的休闲娱乐游戏\n清新海岛主题 感受缤纷夏日的欢乐氛围\n\n二十种鲜切水果 每一种都有独特的外观\n指尖轻轻滑动 瞄准位置松手即可投放\n\n相同水果碰撞 逐步合成更大的水果\n巧妙利用果篮空间 避免水果堆过警戒线\n随机出果机制 每一局都有不同的体验\n\n触发连续合成 最高享受四倍积分奖励\n\n经典模式悠闲畅玩 尽情挑战合成极限\n六十秒限时模式 体验紧张刺激的冲分乐趣\n\n解锁隐藏水果图鉴 收集属于你的合成成果\n\n随时随地开启游戏 \n挑战最高分合成大西瓜",
+    "preview": [
+      "media/小米手环11-游戏中.png",
+      "media/小米手环11-主页.png",
+      "media/小米手环9Pro-游戏中.png",
+      "media/红米手表5-游戏中.png",
+      "media/小米手环9Pro-主页.png"
+    ],
+    "icon": "media/合成西瓜-主图标.webp",
+    "cover": "media/合成西瓜-果篮宣传图-原版.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往爱发电",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.1",
+      "file_name": "downloads/合成西瓜-方屏款.rpk",
+      "versionCode": 12
+    },
+    "xmrw5xring": {
+      "version": "1.1.1",
+      "file_name": "downloads/合成西瓜-方屏款.rpk",
+      "versionCode": 12
+    },
+    "xmrw6": {
+      "version": "1.1.1",
+      "file_name": "downloads/合成西瓜-方屏款.rpk",
+      "versionCode": 12
+    },
+    "xmb9p": {
+      "version": "1.1.1",
+      "file_name": "downloads/合成西瓜-方屏款.rpk",
+      "versionCode": 12
+    },
+    "xmb10p": {
+      "version": "1.1.1",
+      "file_name": "downloads/合成西瓜-方屏款.rpk",
+      "versionCode": 12
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/合成西瓜-胶囊屏款.rpk",
+      "versionCode": 11
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/合成西瓜-胶囊屏款.rpk",
+      "versionCode": 11
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/合成西瓜-胶囊屏款.rpk",
+      "versionCode": 11
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/合成西瓜-胶囊屏款.rpk",
+      "versionCode": 11
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/合成西瓜-胶囊屏款.rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {}
+}
